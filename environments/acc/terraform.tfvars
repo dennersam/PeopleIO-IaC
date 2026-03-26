@@ -1,0 +1,5 @@
+subscription_id = "7da2b06a-25c2-4827-801e-ff72fe19d7cf"
+environment     = "acc"
+location        = "westus2"
+app_service_sku = "B1"
+alert_email     = "dennermpb@outlook.com"
